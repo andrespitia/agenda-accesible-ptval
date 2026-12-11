@@ -1,0 +1,2 @@
+Tareas personales
+- Crear tarea con nombre e imagen
