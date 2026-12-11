@@ -2,3 +2,4 @@ Pasos de una tarea
 - Lista de pasos con pictogramas
 - Marcar cada paso como terminado
 - Reloj visual durante la tarea
+- Corrección: el reloj visual se reinicia al cambiar de tarea
