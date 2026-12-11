@@ -1,0 +1,2 @@
+Pantalla de login accesible
+- Selección de usuario por foto

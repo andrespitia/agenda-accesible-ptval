@@ -1,0 +1,2 @@
+Validación del acceso
+- Contraseña de 3 pictogramas
