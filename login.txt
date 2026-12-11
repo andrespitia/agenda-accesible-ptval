@@ -1,2 +1,3 @@
 Pantalla de login accesible
 - Selección de usuario por foto
+- Botón grande de entrar con pictograma
