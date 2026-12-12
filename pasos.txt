@@ -3,3 +3,4 @@ Pasos de una tarea
 - Marcar cada paso como terminado
 - Reloj visual durante la tarea
 PRUEBAS REALIZADAS: OK
+- Recordar el último usuario

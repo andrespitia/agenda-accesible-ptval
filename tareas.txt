@@ -1,2 +1,5 @@
 Tareas personales
 - Crear tarea con nombre e imagen
+- Hora de inicio y fin de la tarea
+- Días de la semana en que se repite
+- Modo de alto contraste
