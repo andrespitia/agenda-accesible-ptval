@@ -2,6 +2,7 @@ Pasos de una tarea
 - Lista de pasos con pictogramas
 - Marcar cada paso como terminado
 - Reloj visual durante la tarea
+el reloj visual se reinicia al cambiar de tarea
 - Recordar el último usuario
 - Sonido al terminar un paso.
 PRUEBAS REALIZADAS: OK
