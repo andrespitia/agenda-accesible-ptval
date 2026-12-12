@@ -1,0 +1,4 @@
+Validación del acceso
+- Contraseña de 3 pictogramas
+- Aviso visual si la contraseña es incorrecta
+- Bloqueo temporal tras 5 intentos fallidos
