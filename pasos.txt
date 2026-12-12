@@ -1,3 +1,6 @@
 Pasos de una tarea
 - Lista de pasos con pictogramas
+- Marcar cada paso como terminado
+- Reloj visual durante la tarea
+PRUEBAS REALIZADAS: OK
 - Recordar el último usuario
