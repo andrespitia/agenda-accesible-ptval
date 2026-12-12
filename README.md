@@ -38,3 +38,6 @@ App móvil de agenda accesible para el alumnado del Programa de Transición a la
 |---|---|
 | `v1.0` | Hito 1: tareas 1 y 2 integradas en `main` |
 | `v1.1` | Corrección de la primera incidencia de Jira |
+| v1.2 | Aportaciones de Ricardo y Leonell |
+| v1.3 | Tareas integradas por sus responsables y corrección SCRUM-5 restaurada |
+
